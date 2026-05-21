@@ -1,0 +1,116 @@
+A. Notebook
+1. CNDPT: là công nghệ kết hợp nhiều loại dữ liệu
+2. IDE: môi trường phát triển tích hợp -> để code
+3. Dữ liệu tuyến tính là dl được trình bày theo thời gian cố định, user chỉ xem và nghe theo trình tự cố định sẵn 
+Ví dụ: âm thanh và video
+4. Siêu văn bản là vb chưa hình ảnh, liên kết 
+5. CMD là trình thông dịch dòng lệnh
+6. Công cụ để pt CNDPT là : adobe flash
+-	Nó là phần mềm để thiết kế đồ họa vector, hoạt hình, .. và nd tương tác
+-	MS Paint: dùng để chỉnh sửa ảnh cơ bản
+-	WinRAR: nén và giải nén tệp tin
+-	Audacity: dùng để chỉnh sửa âm thanh
+-	Moodle: HT QL học tập, giúp tạo các khóa học trực tuyến onl
+-	
+7. Định dang dl thường được sd trong cndpt: jpeg ( lưu ảnh chất luọng cao và nén có mất dữ liệu)
+-	Csv: dl bảng
+-	.exe: tệp thực thi
+8. Trích rút thông tin đa pt là: quá trình lấy ra thông tin quan trọng từ data( hình ảnh, âm thanh)
+9. Tần số âm thanh con ng nghe được là: 20- 20000Hz
+10. Tín hiệu âm thanh được số hóa bằng kĩ thuật: quantization ( lượng tử hóa)
+-	Rasterization: dùng cho đồ họa máy tính ( chuyển ảnh vector sang bitmap)
+-	Compression: nén dữ liệu, xảy ra sau khi số hóa
+-	Vectorization: ngược lại quantization
+11. Định dạng tệp âm thanh k nén là: WAV ( lưu trữ toàn bộ dl gốc)
+-	MP3, AAC: định dạng nén mất dữ liệu gốc
+-	FLV: đinh dạng tệp video( 
+12. Kĩ thuật dùng để phân tích thành phần tần số của tín hiệu âm thanh: biến đổi Fourier ( để chuyển đổi tín hiệu từ miền thời gian (biên độ theo thời gian) sang miền tần số (thành phần tần số). Nó cho phép phân tích các tần số nào có mặt trong tín hiệu âm thanh và cường độ của)
+-	Phân cụm K-Mean: thuật toán học máy, kp kĩ thuật
+-	Mã hóa Huffman: nén dl dựa trên tần suất suất hiên của kí tự
+-	Nén RLE: nén dữ liệu k mất mát
+13. Bộ đặc trưng phổ biến trong trích chọn âm thanh là: MFF ( mô phỏng cách tai người nghe âm thanh – thang đo Mel)
+-	HOG / SIFT/ LBP: xử lý ảnh, nhận dạng đối tượng
+14. Công cụ dùng để xử lý âm thanh: Adobe, Sonic Visualiser, Praat
+15. Sampling rate – trong âm thanh: tần số lấy mẫu. 
+Tăng SR -> tăng độ chi tiết
+16. Trích chọn đặc trưng âm thanh giúp: tăng hiệu quả phân tích
+17. Mono: có một kênh âm thanh duy nhất, phát ra từ 1 điểm cố định
+     Stereo: sd 2 kênh truyền riêng biệt ( trái/ phải) để tạo k gian và hướng âm thanh sống động hơn
+18. Để lọc nhiều âm thanh dùng : Noise cancellation ( phân tích tiếng ồn nền và tạo ra các sóng âm ngược pha để triệt tiêu chúng)
+-	Color balancing ( cân bằng màu): kĩ thuật xử lý ảnh
+-	Edge detection ( phát hiện cạnh): KT xử lý ảnh để tìm biên cạnh của vật thể
+19. GIF: hỗ trợ hoạt ảnh ( animation)
+-	Nén ảnh GIF hỗ trợ tối đa: 256 màu
+-	.gif: lưu trữ ảnh động , kp video
+-	Không phù hợp cho ảnh màu chất lượng cao vì giới hạn 256 màu
+20. Một pixel trong ảnh là một điểm màu
+21. Định dạng video phổ biến hiện nay: .avi -> k nén hoặc nén ít
+22. Video full HD có độ phân giải: 1920 x 1080
+-	Độ phân giải 4K: 3840x2160
+23. Kĩ thuật nén ảnh “ lossless” : nén mà k mất dữ liệu
+15.  PFS trong video: frames per second
+-	MP4: MPEG-4
+16. KT nén ảnh LZW : nén dl mà k mất dữ liệu
+-	Định dạng GIF:
+-	File TIFF
+-	File nén .z
+17. Nén video dùng cho streaming: mp4, yêu cầu mạng tốc độ cao
+18. BMP: không nén
+19. Độ sâu màu 8 bit: 256 màu
+20. Vector graphic: dùng để lưu trữ dl dạng hình học
+21. Kdenlive: công cụ chỉnh sửa video mã nguồn mở
+22. Sharpening ( làm nét): Là kỹ thuật tăng độ tương phản giữa các điểm ảnh liền kề để làm nổi bật các đường nét và chi tiết bị mờ trong ảnh.
+-	Blurring: làm mờ ảnh
+-	Downsampling: Giảm độ phân giải hoặc kích thước của ảnh.
+-	HDR: Kỹ thuật dải tương phản động mở rộng, giúp chi tiết vùng sáng tối rõ ràng hơn
+23. TIFF: để in ảnh chất lươgj cao, k nén hoặc nén bảo toàn chi tiết
+
+24. JPEG/ JPG: lưu ảnh chất lương cao và nén có mất dl -> hỉ tối ưu cho việc hiển thị trên màn hình/web.
+25. PNG: Tối ưu cho thiết kế đồ họa, web, hoặc ảnh có nền trong suốt. Hệ màu của PNG là RGB, không phù hợp cho hệ màu chuẩn của máy in
+Nén ảnh mà k làm mất dữ liệu
+26. H.264: chuẩn nén dùng cho video, để truyền video trực tuyến vì cân bằng giữa chất lượng va dung lượng
+27. SVG, EPS: định dạng ảnh vector phổ biến
+28. Một video 30 fps: 30 khung hình/ giây
+29. Bitrate: lượng dữ liệu được truyền hoặc xử lý trong 1 giây , đơn vị: bps -> ảnh hưởng đến kich thước và chất lượng video
+30. Ảnh động là tập hợp nhiều hình ảnh tĩnh hiển thị liên tiếp với tốc độ nhanh để tạo cảm giác chuyển động. ( dùng GIF để nén)  VD: GIF meme
+31. VCL Media player: à trình phát đa phương tiện chuyên dụng, cho phép bạn mở video và xem chi tiết các thông số kỹ thuật (như codec, độ phân giải, tốc độ khung hình, bitrate) thông qua tính năng Media Information.
+32. Video RAW: chưa qua nén hoăc qua chỉnh sửa
+33. Ảnh Raster (bitmap): Được tạo từ các điểm ảnh (pixel). Loại ảnh này rất phù hợp cho ảnh chụp phức tạp, nhưng sẽ bị vỡ nét (mờ, răng cưa) khi phóng to quá mức. Dung lượng ảnh sẽ rất lớn nếu muốn giữ độ nét cao
+-	Định dạng JPEG or WebP -> phù hợp cho ảnh chụp thực tế, cam 360 độ
+-	
+
+Ảnh Vector: Được tạo thành từ các thuật toán, đường nét và hình khối hình học. Ảnh vector có thể phóng to, thu nhỏ vô cực mà không bao giờ bị vỡ nét, giúp tối ưu hóa không gian lưu trữ và đảm bảo hiển thị sắc nét trên mọi kích thước màn hình hoặc ấn phẩm in ấn
+34. Hiện tượng Blocky: là hiện tượng hình ảnh/video xuất hiện các ô vuông rõ rệt, làm ảnh bị vỡ hoặc mờ.
+NN: nén quá mạnh ( bitrate thấp)
+35. SVG: được dùng tốt nhất trong biểu đồ, sơ đồ kĩ thuật
+-	là định dạng đồ họa vectơ dựa trên các thuật toán toán học, cho phép hình ảnh co giãn vô hạn -> phóng to thoải mái ( VECTOR)
+36. HDR: là công nghệ giúp hiển thị dải sáng rộng hơn giữa vùng sáng và vùng tối.
+Kết quả:Vùng sáng không bị cháy sáng,Vùng tối vẫn thấy chi tiết, Màu sắc sống động và chân thực hơn
+37. 24 FPS: video cần ít nhất đê hiển thị mượt
+-	30 FPS: Chuẩn thường thấy trên các chương trình truyền hình và video trực tuyến.
+-	60 FPS: Mang lại độ mượt mà tối đa, lý tưởng cho các video hành động nhanh hoặc chơi game.
+38. Progressive (thường có chữ "p" sau độ phân giải, ví dụ: 1080p): Hiển thị toàn bộ các dòng quét của khung hình cùng một lúc, từ trên xuống dưới theo thứ tự tuần tự. Cách này mang lại hình ảnh sắc nét, mượt mà và không bị răng cưa.
+Interlaced (thường có chữ "i", ví dụ: 1080i): Chia mỗi khung hình thành 2 trường (field): một trường chứa các dòng kẻ lẻ và một trường chứa các dòng kẻ chẵn. Chúng được hiển thị luân phiên cực nhanh để đánh lừa thị giác. Mục đích ban đầu là tiết kiệm băng thông truyền hình, nhưng dễ gây ra hiện tượng xé hình hoặc răng cưa khi vật thể chuyển động nhanh
+39.   .mov: của HDH MacOS
+40. Bước đầu tiên khi cần xử lý ảnh cho hệ thống nhận diện khuôn mặt thường là Chuyển sang grayscale (ảnh xám). -> Việc chuyển đổi này giúp loại bỏ thông tin màu sắc không cần thiết, giảm độ phức tạp tính toán và giúp thuật toán tập trung vào các đặc trưng cấu trúc, đường nét chính của khuôn mặt (như mắt, mũi, miệng).
+41.  .mp4: Đây là tiêu chuẩn vàng cho web. Nó cung cấp chất lượng hình ảnh sắc nét nhưng dung lượng tệp rất nhẹ nhờ khả năng nén tuyệt vời
+-	Làm ứng dụng quay phim màn hình
+42. Median filter: loại bỏ nhiễu ma vẫn giữ đươc độ săc nét của các đường viền ảnh
+-	Resize: thay đổi kích thước ảnh, k có td khử nhiễu
+-	Gamma correction: Hiệu chỉnh độ sáng/tối của ảnh, không dùng để giảm nhiễu.
+-	Crop: Cắt xén một phần khung hình, không giải quyết vấn đề nhiễu ảnh.
+43. Lưu ảnh để làm việc với các mạng CNN( mạng nơ ron) dùng: PNG hoặc JPEG ( raster)
+44. Metadata: dữ liệu mô tả dl khác
+45. BLOB (Binary Large Object) là kiểu dữ liệu dùng để lưu dữ liệu nhị phân kích thước lớn.
+46. VR ( Virtual Reality)
+-	Android VR: HDH để PT VR
+-	Thiết bị theo dõi đầu ( gắn trên đầu ) của user: HMD (Head- Mounted Display) – VD:  Meta Quest 3 ,HTC Vive, PlayStation VR2
+-	Đầu vào : Bộ điều khiển và bàn phím
+-	Thiết bị lưu trữ : USB
+-	Đầu ra:loa
+-	Haptic: bộ phản hồi xúc giác
+-	Stereoscopic rendring: KT dựng hình lập thể ->  tạo cảm giác chiều sau chân thực hơn
+-	IMU:: cảm biến định hướng
+47. AR ( Môi trường thực tế tăng cường)  là công nghệ chèn đối tượng ảo vào môi trường thật theo thời gian thực.
+
+
