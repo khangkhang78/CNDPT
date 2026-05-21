@@ -1,7 +1,7 @@
 A. Notebook
 1. CNDPT: là công nghệ kết hợp nhiều loại dữ liệu
 2. IDE: môi trường phát triển tích hợp -> để code
-3. Dữ liệu tuyến tính là dl được trình bày theo thời gian cố định, user chỉ xem và nghe theo trình tự cố định sẵn 
+3. Dữ liệu tuyến tính là dl được trình bày theo thời gian cố định, user chỉ xem và nghe theo trình tự cố định sẵn ( ÂM thanh)
 Ví dụ: âm thanh và video
 4. Siêu văn bản là vb chưa hình ảnh, liên kết 
 5. CMD là trình thông dịch dòng lệnh
@@ -77,9 +77,7 @@ Nén ảnh mà k làm mất dữ liệu
 32. Video RAW: chưa qua nén hoăc qua chỉnh sửa
 33. Ảnh Raster (bitmap): Được tạo từ các điểm ảnh (pixel). Loại ảnh này rất phù hợp cho ảnh chụp phức tạp, nhưng sẽ bị vỡ nét (mờ, răng cưa) khi phóng to quá mức. Dung lượng ảnh sẽ rất lớn nếu muốn giữ độ nét cao
 -	Định dạng JPEG or WebP -> phù hợp cho ảnh chụp thực tế, cam 360 độ
--	
-
-Ảnh Vector: Được tạo thành từ các thuật toán, đường nét và hình khối hình học. Ảnh vector có thể phóng to, thu nhỏ vô cực mà không bao giờ bị vỡ nét, giúp tối ưu hóa không gian lưu trữ và đảm bảo hiển thị sắc nét trên mọi kích thước màn hình hoặc ấn phẩm in ấn
+Ảnh Vector: Được tạo thành từ các thuật toán, đường nét và hình khối hình học. Ảnh vector có thể phóng to, thu nhỏ vô cực mà không bao giờ bị vỡ nét, giúp tối ưu hóa không gian lưu trữ và đảm bảo hiển thị sắc nét trên mọi kích thước màn hình hoặc ấn phẩm in ấn -> SVG
 34. Hiện tượng Blocky: là hiện tượng hình ảnh/video xuất hiện các ô vuông rõ rệt, làm ảnh bị vỡ hoặc mờ.
 NN: nén quá mạnh ( bitrate thấp)
 35. SVG: được dùng tốt nhất trong biểu đồ, sơ đồ kĩ thuật
@@ -112,5 +110,44 @@ Interlaced (thường có chữ "i", ví dụ: 1080i): Chia mỗi khung hình th
 -	Stereoscopic rendring: KT dựng hình lập thể ->  tạo cảm giác chiều sau chân thực hơn
 -	IMU:: cảm biến định hướng
 47. AR ( Môi trường thực tế tăng cường)  là công nghệ chèn đối tượng ảo vào môi trường thật theo thời gian thực.
-
+48. dữ liệu đa phương tiện có tính phi cấu trúc, kích thước lớn, và đa dạng về định dạng nên việc tự động nhận dạng và trích xuất thông tin chính xác phức tạp hơn so với dữ liệu văn bản.
+49. TP của HT DPT: Phần cứng (máy tính, thiết bị nhập/xuất), phần mềm xử lý, dữ liệu đa phương tiện, mạng truyền tải
+50. Tần số âm thanh đo bằng đơn vị: hertz
+- Đo cường độ âm thanh: decibel
+51. Biên độ sóng âm ảnh hưởng đến: độ to nhỏ của âm thanh 
+52. Pixel: Phần tử ảnh nhỏ nhất của hình ảnh số
+- Đô phân giải được đo bằng pixel
+53. Các chuẩn nén âm thanh
+-	MP3 (MPEG 1 layer 3): ra đời năm 1980 từ viện nghiên cứu Fraunhoufer Institute (Đức).
+-	ACC: Ra đời năm 1997 từ Fraunhofer Institue (Đức) kết hợp với một số công ty như AT&T, Sony, Dolby, là định dạng cảitiến của MP3.
+-	  OGG: Là định dạng nguồn mở được Xiph.org Foundation đề xuất năm 1993, nén tốt và có chất lượng ở tốc độ bit thấp.
+-	Realaudio: Định dạng của công ty RealNetworks, chủ yếu dùng cho phát nhạc trực tuyến, định dạng đầu tiên ra đời năm 1995, đến nay đã có RealAudio 10 
+-	WMA: Định dạng âm thanh của Microsoft, ra mắt năm 1999, trên lý thuyết có thể nén 96 kbps với chất lượng của MP3 128 kbps. WMA cũng phổ biến trong thế giới âm thanh phát trực tuyến
+54. Nén không mất mát thông tin: Mã hóa Huffman ,Mã hóa Huffman sửa dổi, Mã hóa số học,  Giải thuật Lempel – Ziv _ Welch (LZW)
+55. Nén có mất mát thông tin: • Các phương pháp nén âm thanh đơn giản: • LCP(Linear Predictive Coding) • CELP (Code Excited Linear Predictor) 
+56. Nén âm thanh dùng mô hình âm – tâm lý (Psychoacoustics): • Hệ thống nghe và phát âm của con người • Che tần số • Băng giới hạn • Che nhất thời
+57. Ảnh tĩnh: Biểu diễn bởi hàm độ chói của các biễn toạn độ trong mặt phẳng ảnh I(x,y). 
+ Ảnh động: Hàm độ chói của các biến tọa độ mặt phẳng và biến thời gian I(x,y,t)
+58. Tấn số và Độ phân giải  video
+NTSC (525 d ng, 30 khung hình/giây) , PAL (625 d ng, 25 khung hình/giây) ,SECAM (625 d ng, 25 khung hình/giây) ,Phim (24 khung hình/giây) ,HDTV (16:9, 720 d ng, 60 khung hình/giây) , SVGA: 72 khung hình/giây, 1024x720 pixel
+59. Công cụ xử lý ảnh và video: Gimp, plug in c
+60. MỐT SỐ HỆ CƠ SỞ DỮ LIỆU ĐA PHƯƠNG TIỆN • Hệ thống PICTION • Hệ thống QBIC • Hệ thống CVQL • Hệ thống VEVA • Hệ thống V-QBE
+61. Lịch sử PT của VR
+1962 : Sensorama (từ hãng phim Morton Heilig)
+• 1970 : Thể hiện hóa thế giới ảo lên màn hình
+• 1970 : Thiết bị Head Mounted Display đầu tiên: bởi Daniel
+•Vivkers từ Utah University (Ý tưởng của Ivan Sutherland / MIT)
+• 1982 : Dataglove
+• 1980-85 : Sản phẩm hiện thực ảo thương mại đầu tiên tên Virtual Cockpit (British
+Aerospace) có khả năng nắm bắt cử động của đầu, tay, mắt. Hiển thị hình ản và âm
+thanh 3D, nhận dạng giọng nói, phản hồi tương tác...
+• 1990-95 : Trở nên phổ biến trong phim ảnh, sách báo...
+• 2010-nay: Phát triển các thiết bị hiện thực ảo hướng người dùng phổ thông
+62. Phân loại VR
+- Ánh xạ video (video-mapping): – Ưu điểm của hệ thống và các ứng dụng loại nay là chi phí và giá cả thấp, có thể dùng được cả với PC thông dụng và các thiết bị thông dụng khác. – Phù hợp với việc phát triển những ứng dụng đại trà và các sản phẩm cấp thấp không cần đến đội chính xác tuyệt đối.
+- Thế giới thực bổ sung (augemented reality): – Sự kết hợp giữa đồ hoạ và thế giới thực tạo thành 1 hệ thống chung phục vụ cho việc nhìn nhận và đánh giá thế giới thực. – Kết hợp Telepresence và các hệ thống thực tại ảo cho ta một thực tại hỗn hợp(Mixed Reality) hay các hệ thống mô phỏng liền mạch (Seamless Simulation systems). – Ở đây, các dữ liệu vào sinh ra bởi máy tính sẽ được hợp nhất (kết hợp ) với các dữ liệu vào telepresence và /hoặc quan điểm (cách nhìn ) về thế giới thực của người sử dụng .
+63. Phân loại
+- Immersive Virtual Environments- môi trường ảo hoà nhập – các đối tượng tương tác quan sát được và độc lập hoàn toàn với thế giới thật – Cảnh ảo phản ứng lại các hành động tương tác của đối tượng. – các đối tượng không thể tác động lên môi trường thật 
+- Semi-Immersive Virtual Environments-môi trường ảo bán hoà nhập – các đối tượng có thể tác động lên cả môi trường thật và ảo – vai trò của các đối tượng trong môi trường ảo lớn hơn nhiều so với môi trường thật – tác động nên môi trường thực là rất hạn chế 
+- Non-Immersive Virtual Environments – VR thông thường – các cảnh 3D như là 1 phần của thế giới thật (môi trường vật lý) – các đối tượng đáp lại hoàn toàn trong thế giới thật – Tồn tại rất ít quan hệ với môi trường ảo - VE
 
